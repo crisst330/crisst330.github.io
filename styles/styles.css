@@ -1,0 +1,122 @@
+/* Basic styling for the webpage */
+
+/* html is the root element of the document and it represents the entire HTML document. 
+All elements inside of the <html> element will inherit the same font-size and font-family */
+html {
+    /* px means "pixels". The base font size is now 15 pixels high */
+    /* font-size: 15px;
+    font-family: "Lora", serif; */
+    background-color: #669c35;
+} 
+
+/* For question 4 */
+.gallery-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.box {
+    width:150px;
+    height:100px;
+    background-color: lightblue;
+    text-align: center;
+}
+
+/* Border Row Elements*/
+.border-0 {
+    border: 0px solid black;
+}
+.border-5 {
+    border: 5px solid black;
+}
+.border-10 {
+    border: 10px solid black;
+}
+
+/* Margin Row Elements*/
+.margin-0 {
+    margin: 0;
+}
+.margin-5 {
+    margin: 5px;
+}
+.margin-10 {
+    margin: 10px;
+}
+
+/* Padding Row Elements*/
+.padding-0 {
+    padding: 0;
+}
+.padding-5 {
+    padding: 5px;
+}
+.padding-10 {
+    padding: 10px;
+}
+
+/* margin: 0 auto; - first value affects horizontal margin (top & bottom) and auto is left and right side */
+body {
+    width: 625px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+    background: rgb(230, 205, 62);
+    padding: 0 50px 50px 50px;
+    border: 5px solid black
+}
+h1 {
+    margin: 0;
+    padding: 20px 0;
+    font-family: sans-serif;
+    color: rgba(202, 72, 72, 0.929);
+    text-align: center;
+    text-shadow: 3px 3px 1px black;
+    font-size: 40px;
+}
+h3 {
+    margin: 0;
+    padding: 10px 0;
+    font-family: sans-serif;
+    color: rgba(38, 157, 194, 0.929);
+    text-shadow: 2px 2px 1px rgba(134, 75, 15, 0.85);
+    font-size: 24px;
+}
+h4 {
+    margin: 0;
+    padding: 15px 0;
+    font-family:'Times New Roman', Times, serif;
+    color: black;
+    text-shadow: 4px 4px 1px goldenrod;
+    font-size: 21px;
+}
+hr {
+    border: none;
+    border-top: 2px solid #333;
+    margin: 20px 0;
+}
+li {
+    line-height: 1.6;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+img {
+    display: block;
+    max-width: 100%;
+    margin: 0 auto;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid #fc8e07;
+}
+p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #555;
+    letter-spacing: 1px;
+}
+a {
+    color: #007BFF;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
